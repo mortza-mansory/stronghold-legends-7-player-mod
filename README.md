@@ -131,9 +131,9 @@ The tool does not remove player starts. To make a lower-player version, start
 from the original editor map rather than from an already customized higher
 player map.
 
-## About translating the project to Go
+## About project in Go
 
-The injector and the complete map tool are now pure Go.
+The injector and the complete map tool are pure Go.
 
 The injected DLL remains C for a technical reason: it runs inside the game,
 patches an exact 5-byte call, uses naked assembly thunks for the game's
