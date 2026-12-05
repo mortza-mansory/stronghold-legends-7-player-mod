@@ -1,0 +1,6 @@
+shl6.log
+shl6_nopatch.txt
+*.pdb
+*.lib
+*.obj
+*.exp
